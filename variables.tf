@@ -34,6 +34,14 @@ variable "ingress_rules" {
   }))
   nullable = false
 }
+
 # -------------------------Jenkins file variables-------------------
 variable "fileName" { type = string }
 variable "filePermission" { type = string }
+
+variable "canteen-api-demo" {
+  description = "Name of the private ECR repository."
+  type        = string
+  default     = "canteen-api"
+  nullable    = false
+}
