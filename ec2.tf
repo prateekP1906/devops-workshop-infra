@@ -1,4 +1,3 @@
-
 module "jenkins_ec2" {
   source        = "git::https://github.com/prateekP1906/devops-workshop-terraform-modules.git//ec2?ref=ec2-module&depth=1"
   ami_id        = var.ami_id
@@ -9,7 +8,7 @@ module "jenkins_ec2" {
 }
 
 module "jenkins_ssh_key" {
-  source         = "git::hhttps://github.com/prateekP1906/devops-workshop-terraform-modules.git//local-file?ref=local-file&depth=1"
+  source         = "git::https://github.com/prateekP1906/devops-workshop-terraform-modules.git//local-file?ref=local-file&depth=1"
   fileName       = var.fileName
   content        = "${chomp(module.jenkins_ec2.private_key)}\n"
   filePermission = var.filePermission

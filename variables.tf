@@ -39,6 +39,11 @@ variable "ingress_rules" {
 variable "fileName" { type = string }
 variable "filePermission" { type = string }
 
+variable "instance_name" {
+  description = "Name tag for the Jenkins EC2 instance."
+  type        = string
+}
+
 variable "canteen-api-demo" {
   description = "Name of the private ECR repository."
   type        = string
